@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobFinder Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Job<span>Finder</span></h1>
+        <p>Your next big opportunity starts here.</p>
+    </header>
+
+    <main class="container">
+        <section class="search-box">
+            <input type="text" id="jobRole" placeholder="Job Title (e.g. Developer)">
+            <input type="text" id="location" placeholder="Location (e.g. New York)">
+            <button id="searchBtn">Find Jobs</button>
+        </section>
+
+        <div id="loader" class="status-msg hidden">Searching live jobs...</div>
+        <div id="errorMessage" class="status-msg error hidden"></div>
+
+        <section id="jobsContainer" class="job-grid"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
